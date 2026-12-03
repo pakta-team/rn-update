@@ -1,4 +1,4 @@
-# [INPUT]: 依赖 Expo57 样例锁、本轮 SDK 原生源码、插件及平台工具链
+# [INPUT]: 依赖 Expo57 样例锁、本轮 SDK 原生源码、插件及平台工具链；Android JDK 由固定版本的 setup-java 提供
 # [OUTPUT]: 提供 Android/iOS Expo Release 编译及独立 Expo57 x86_64 真坏 JS 救援设备门禁
 # [POS]: Expo Modules 消费端；编译宿主保持原样，设备宿主显式消费同轮 Android 候选且独立留证
 # [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
@@ -74,7 +74,7 @@ jobs:
           xcode-version: '26.4'
       - name: Set up Java
         if: matrix.platform == 'android'
-        uses: actions/setup-java@v5
+        uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
         with:
           distribution: temurin
           java-version: '17'
@@ -180,7 +180,7 @@ jobs:
         with:
           node-version: 24
       - uses: oven-sh/setup-bun@v2
-      - uses: actions/setup-java@v5
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
         with:
           distribution: temurin
           java-version: '21'

@@ -2,6 +2,10 @@
 
 同步日期：2026-11-15。SDK 来源为整合仓库提交 `69aac6a8f4f1c7a4b5b910b49940f0203f29699d` 的 `rn-update/` 子树；公开仓库同步前为 `b2eba4c`。用户已指定 SDK 与独立 CLI 统一采用 `1.2.0`。
 
+## 2026-12-03 源码增量
+
+本轮仅移植三个 CI 工作流的六处 setup-java 固定引用。SDK 运行时代码与版本没有变化。保留独立仓库工作目录与跨仓 CLI 检出。来源：整合仓库 `0be23d65`。此轮不变更 1.2.0 标签。
+
 ## 同步与边界
 
 - 同步 SDK 功能、优化、修复、共享 C++ 内核、Android 四 ABI 库、Apple/Expo/Harmony 适配、测试、示例和架构地图；删除源端已退休的 `cpp/update_flow_core/update_flow_jni.cpp`。

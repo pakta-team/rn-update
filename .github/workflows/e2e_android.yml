@@ -1,4 +1,4 @@
-# [INPUT]: 依赖当前 SDK/CLI、固定 NDK 与 React Native 消费端工程
+# [INPUT]: 依赖当前 SDK/CLI、固定 NDK 与 React Native 消费端工程；Android JDK 由固定版本的 setup-java 提供
 # [OUTPUT]: 提供同轮四 ABI 库及 Release/Debug/旧架构设备验证，两个 Release leg 追加真实坏 JS 救援
 # [POS]: Android 宿主矩阵；校验同轮原生库，action 内设备命令显式定位 workspace 中的宿主
 # [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
@@ -117,7 +117,7 @@ jobs:
             ${{ runner.os }}-bun-e2e-
 
       - name: Setup Java
-        uses: actions/setup-java@v5
+        uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
         with:
           distribution: temurin
           java-version: '17'
@@ -269,7 +269,7 @@ jobs:
             ${{ runner.os }}-bun-e2e-
 
       - name: Setup Java
-        uses: actions/setup-java@v5
+        uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
         with:
           distribution: temurin
           java-version: '17'
@@ -403,7 +403,7 @@ jobs:
             ${{ runner.os }}-bun-e2e-
 
       - name: Setup Java
-        uses: actions/setup-java@v5
+        uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
         with:
           distribution: temurin
           java-version: '17'

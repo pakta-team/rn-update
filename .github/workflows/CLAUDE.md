@@ -3,6 +3,8 @@
 
 工作流中的运行目录、paths、缓存、artifact 和脚本入口均以独立 SDK 根目录为基准。CLI 通过 setup-cli 单独检出；手动 cli_ref、仓库变量 RNU_CLI_REF、main 依次回退，真实运行记录实际提交。CLI 自身的测试与发布留在 CLI 仓库。SDK/CLI 本轮共同版本为 1.2.0；设备 CI 消费前须先将配套 CLI 同步到公开远端，或将 cli_ref/RNU_CLI_REF 固定到已存在的配套提交或 tag，不能将本机未推送内容称为 CI 输入。
 
+Android 任务固定使用 setup-java 6.3.0 的提交 SHA。各任务保留自己的 Temurin 版本。
+
 成员清单
 test.yml: JS/JVM/JNI/C++/HAR/候选消费及 Apple 源码检查，tvOS 独立 Release 宿主执行两版本 forceBoot、重启和缓存恢复。
 lint.yml: 冻结 SDK 依赖后执行 Biome、TypeScript、Harmony 与桥接契约静态检查。

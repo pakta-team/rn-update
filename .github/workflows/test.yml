@@ -1,4 +1,4 @@
-# [INPUT]: 依赖独立仓库 SDK 源码、共享核、Android/Harmony/Apple 工具链与候选校验脚本
+# [INPUT]: 依赖独立仓库 SDK 源码、共享核、Android/Harmony/Apple 工具链与候选校验脚本；Android JDK 由固定版本的 setup-java 提供
 # [OUTPUT]: 提供 JS/JVM/JNI/C++/HAR/包消费、Apple 源码与 tvOS 真 RN/OTA/缓存恢复门禁
 # [POS]: 多平台验证编排；验证分支 push 可直接执行，不借用默认分支旧结果
 # [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
@@ -65,7 +65,7 @@ jobs:
         with:
           node-version: 24
       - uses: oven-sh/setup-bun@v2
-      - uses: actions/setup-java@v5
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
         with:
           distribution: temurin
           java-version: '17'
